@@ -1,0 +1,513 @@
+<!DOCTYPE html>
+<html lang="en" data-bs-theme="dark">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Professional resume of Janson Kunz - Pre-Business student at BYU with sales and leadership experience">
+    <title>Janson Kunz - Professional Resume</title>
+    
+    <!-- Bootstrap 5 CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Google Fonts - Inter -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <!-- Custom CSS -->
+    <link href="css/main.css" rel="stylesheet">
+    <!-- Favicon -->
+    <link rel="icon" type="image/x-icon" href="images/favicon.ico">
+    <style>
+        /* Custom resume-specific styles */
+        .resume-header {
+            border-bottom: 2px solid var(--primary-color);
+            padding-bottom: 1.5rem;
+            margin-bottom: 2rem;
+        }
+        
+        .section-title {
+            color: var(--primary-color);
+            position: relative;
+            padding-bottom: 0.5rem;
+            margin-bottom: 1.5rem;
+        }
+        
+        .section-title:after {
+            content: '';
+            position: absolute;
+            left: 0;
+            bottom: 0;
+            width: 60px;
+            height: 3px;
+            background-color: var(--primary-color);
+        }
+        
+        .experience-item, .education-item {
+            margin-bottom: 2rem;
+            padding-bottom: 1.5rem;
+            border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+        }
+        
+        .experience-item:last-child, .education-item:last-child {
+            border-bottom: none;
+            margin-bottom: 0;
+            padding-bottom: 0;
+        }
+        
+        .job-title, .degree {
+            font-weight: 600;
+            color: var(--light-text);
+            margin-bottom: 0.25rem;
+        }
+        
+        .company, .school {
+            font-weight: 500;
+            color: var(--primary-color);
+        }
+        
+        .date {
+            color: var(--secondary-color);
+            font-size: 0.9rem;
+        }
+        
+        .skill-tag {
+            display: inline-block;
+            background: rgba(13, 110, 253, 0.2);
+            color: var(--primary-color);
+            padding: 0.35rem 1rem;
+            border-radius: 50px;
+            margin: 0.25rem;
+            font-size: 0.9rem;
+            border: 1px solid rgba(13, 110, 253, 0.3);
+        }
+        
+        .contact-info i {
+            width: 24px;
+            text-align: center;
+            margin-right: 0.5rem;
+            color: var(--primary-color);
+        }
+        
+        @media print {
+            body {
+                background: white !important;
+                color: #212529 !important;
+                font-size: 12pt;
+            }
+            
+            .container {
+                max-width: 100% !important;
+                padding: 0 1.5rem !important;
+            }
+            
+            .section-title, .job-title, .company, .school, .degree {
+                color: #0d6efd !important;
+            }
+            
+            .skill-tag {
+                background: #f8f9fa !important;
+                border: 1px solid #dee2e6 !important;
+                color: #0d6efd !important;
+            }
+            
+            .no-print {
+                display: none !important;
+            }
+        }
+        /* Additional resume-specific styles */
+        .resume-section {
+            padding: 2rem 0;
+            border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+        }
+        .resume-section:last-child {
+            border-bottom: none;
+        }
+        .resume-item {
+            margin-bottom: 2rem;
+        }
+        .resume-item:last-child {
+            margin-bottom: 0;
+        }
+        .resume-item h4 {
+            color: #4dabf7;
+            margin-bottom: 0.5rem;
+        }
+        .resume-item .subheading {
+            color: #adb5bd;
+            font-weight: 500;
+            margin-bottom: 0.5rem;
+        }
+        .resume-item .date {
+            color: #6c757d;
+            font-size: 0.9rem;
+            margin-bottom: 0.5rem;
+            display: block;
+        }
+        .skills-list {
+            list-style: none;
+            padding: 0;
+            display: flex;
+            flex-wrap: wrap;
+            gap: 0.5rem;
+        }
+        .skill-tag {
+            background: rgba(77, 171, 247, 0.2);
+            color: #4dabf7;
+            padding: 0.25rem 0.75rem;
+            border-radius: 50px;
+            font-size: 0.85rem;
+        }
+        .print-button {
+            position: fixed;
+            bottom: 2rem;
+            right: 2rem;
+            z-index: 1000;
+        }
+        @media print {
+            .print-button, .navbar {
+                display: none !important;
+            }
+            body {
+                background: white !important;
+                color: #212529 !important;
+                padding: 0 !important;
+            }
+            .container {
+                max-width: 100% !important;
+                padding: 0 2rem !important;
+            }
+            .resume-section {
+                padding: 1rem 0 !important;
+                border-bottom: 1px solid #dee2e6 !important;
+            }
+            .resume-item h4 {
+                color: #0d6efd !important;
+            }
+            .skill-tag {
+                background: #f8f9fa !important;
+                color: #0d6efd !important;
+                border: 1px solid #dee2e6;
+            }
+        }
+    </style>
+</head>
+<body id="top">
+    <!-- Navigation -->
+    <nav class="navbar navbar-expand-lg navbar-dark fixed-top">
+        <div class="container">
+            <a class="navbar-brand fw-bold" href="index.html">Janson Kunz</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" 
+                    aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link" href="index.html">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link active" aria-current="page" href="resume.html">Resume</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="scratch.html">Scratch Page</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="app.html">Snake Game</a>
+                    </li>
+                </ul>
+                <button onclick="window.print()" class="btn btn-outline-light btn-sm ms-3 no-print">
+                    <i class="bi bi-printer me-1"></i>Print Resume
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Back to Top -->
+    <div class="back-to-top" aria-hidden="true">
+        <a href="#top" aria-label="Back to top">↑</a>
+    </div>
+
+    <!-- Resume Content -->
+    <div class="container py-5 mt-5">
+        <!-- Header Section -->
+        <header class="resume-header text-center text-md-start">
+            <div class="row align-items-center">
+                <div class="col-md-8">
+                    <h1 class="display-4 fw-bold mb-2">Janson Kunz</h1>
+                    <p class="lead text-muted mb-3">Pre-Business Student | Aspiring Accountant</p>
+                    <div class="contact-info d-flex flex-column flex-md-row flex-wrap gap-3 justify-content-center justify-content-md-start">
+                        <div><i class="bi bi-envelope"></i> janson.kunz@byu.edu</div>
+                        <div class="d-none d-md-block">•</div>
+                        <div><i class="bi bi-linkedin"></i> <a href="https://www.linkedin.com/in/jansonkunz/" target="_blank" rel="noopener noreferrer">linkedin.com/in/jansonkunz</a></div>
+                    </div>
+                </div>
+                <div class="col-md-4 text-md-end mt-4 mt-md-0">
+                    <a href="#" class="btn btn-primary no-print" onclick="window.print(); return false;">
+                        <i class="bi bi-download me-2"></i>Download PDF
+                    </a>
+                </div>
+            </div>
+        </header>
+
+        <!-- Education Section -->
+        <section class="resume-section mt-5">
+            <h2 class="section-title"><i class="bi bi-mortarboard me-2"></i>Education</h2>
+            
+            <div class="education-item">
+                <div class="d-flex justify-content-between align-items-start">
+                    <div>
+                        <h3 class="degree mb-1">Pre-Business (Intended Accounting Major)</h3>
+                        <div class="school">Brigham Young University</div>
+                        <div class="date">Expected Graduation: 2028</div>
+                    </div>
+                    <div class="text-md-end">
+                        <span class="badge bg-primary">Current Student</span>
+                    </div>
+                </div>
+                <div class="mt-3">
+                    <h5>Academic Focus:</h5>
+                    <ul class="mb-0">
+                        <li>Planning to pursue a Master's in Accounting (MAcc) program</li>
+                        <li>Maintaining strong academic performance while gaining practical experience</li>
+                        <li>Involved in business and accounting student organizations</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <!-- Experience Section -->
+        <section class="resume-section mt-5">
+            <h2 class="section-title"><i class="bi bi-briefcase me-2"></i>Professional Experience</h2>
+            
+            <!-- Current Position -->
+            <div class="experience-item">
+                <div class="d-flex justify-content-between align-items-start">
+                    <div>
+                        <h3 class="job-title">Sales Manager</h3>
+                        <div class="company">Retrevr Veterinary Technology</div>
+                    </div>
+                    <div class="text-md-end">
+                        <div class="date">November 2025 - Present</div>
+                        <div class="badge bg-success">Current Position</div>
+                    </div>
+                </div>
+                <ul class="mt-2 mb-0">
+                    <li>Lead and mentor a team of sales representatives to achieve and exceed sales targets</li>
+                    <li>Develop and implement strategic sales plans to expand customer base and drive revenue growth</li>
+                    <li>Analyze market trends and competitor activity to identify new business opportunities</li>
+                    <li>Streamline sales processes and implement best practices to improve team efficiency</li>
+                    <li>Build and maintain strong relationships with key clients and veterinary professionals</li>
+                </ul>
+            </div>
+            
+            <!-- Previous Position 1 -->
+            <div class="experience-item">
+                <div class="d-flex justify-content-between">
+                    <div>
+                        <h3 class="job-title">Sales Representative</h3>
+                        <div class="company">Retrevr Veterinary Technology</div>
+                    </div>
+                    <div class="text-md-end">
+                        <div class="date">September 2025 - November 2025</div>
+                    </div>
+                </div>
+                <ul class="mt-2 mb-0">
+                    <li>Developed and maintained relationships with veterinary clinics and professionals</li>
+                    <li>Presented product demonstrations and educated clients on veterinary technology solutions</li>
+                    <li>Collaborated with the marketing team to develop targeted sales materials and campaigns</li>
+                </ul>
+            </div>
+            
+            <!-- Previous Position 2 -->
+            <div class="experience-item">
+                <div class="d-flex justify-content-between">
+                    <div>
+                        <h3 class="job-title">Sales Representative</h3>
+                        <div class="company">Security Metrics</div>
+                    </div>
+                    <div class="text-md-end">
+                        <div class="date">January 2025 - March 2025</div>
+                    </div>
+                </div>
+                <ul class="mt-2 mb-0">
+                    <li>Prospected and generated new business opportunities in the cybersecurity sector</li>
+                    <li>Conducted needs assessments and recommended appropriate security solutions</li>
+                    <li>Managed a pipeline of 50+ potential clients at various stages of the sales cycle</li>
+                    <li>Delivered compelling product demonstrations and presentations to key decision-makers</li>
+                </ul>
+            </div>
+        </section>
+
+        <!-- Skills Section -->
+        <section class="resume-section mt-5">
+            <h2 class="section-title"><i class="bi bi-tools me-2"></i>Core Competencies</h2>
+            
+            <div class="row mt-4">
+                <div class="col-md-6">
+                    <div class="mb-4">
+                        <h5>Sales & Business Development</h5>
+                        <div class="skills-container">
+                            <span class="skill-tag">B2B Sales</span>
+                            <span class="skill-tag">Client Acquisition</span>
+                            <span class="skill-tag">Account Management</span>
+                            <span class="skill-tag">Sales Strategy</span>
+                            <span class="skill-tag">Market Research</span>
+                            <span class="skill-tag">Negotiation</span>
+                            <span class="skill-tag">Customer Relationship Management</span>
+                        </div>
+                    </div>
+                    
+                    <div class="mb-4">
+                        <h5>Leadership & Communication</h5>
+                        <div class="skills-container">
+                            <span class="skill-tag">Team Leadership</span>
+                            <span class="skill-tag">Mentoring</span>
+                            <span class="skill-tag">Presentations</span>
+                            <span class="skill-tag">Public Speaking</span>
+                            <span class="skill-tag">Cross-functional Collaboration</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="col-md-6">
+                    <div class="mb-4">
+                        <h5>Business & Technology</h5>
+                        <div class="skills-container">
+                            <span class="skill-tag">Financial Analysis</span>
+                            <span class="skill-tag">Data Analysis</span>
+                            <span class="skill-tag">Microsoft Office Suite</span>
+                            <span class="skill-tag">CRM Software</span>
+                            <span class="skill-tag">Salesforce</span>
+                            <span class="skill-tag">Business Process Improvement</span>
+                        </div>
+                    </div>
+                    
+                    <div class="mb-4">
+                        <h5>Industry Knowledge</h5>
+                        <div class="skills-container">
+                            <span class="skill-tag">Veterinary Technology</span>
+                            <span class="skill-tag">Cybersecurity</span>
+                            <span class="skill-tag">SaaS Solutions</span>
+                            <span class="skill-tag">B2B Sales</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Achievements section removed as requested -->
+        
+        <!-- Education -->
+        <section class="resume-section mt-5">
+            <h2 class="section-title"><i class="bi bi-mortarboard me-2"></i>Education</h2>
+            <div class="row">
+                <div class="col-12">
+                    <h5>Education</h5>
+                    <div class="education-item">
+                        <h6 class="mb-1">Brigham Young University</h6>
+                        <p class="mb-1">Pre-Business (Intended Accounting Major)</p>
+                        <p class="text-muted small">Expected Graduation: 2028</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- References & Contact -->
+        <section class="resume-section mt-5 no-print">
+            <div class="row">
+                <div class="col-md-6">
+                    <h5 class="section-title">References</h5>
+                    <p class="text-muted">Available upon request</p>
+                </div>
+                <div class="col-md-6 text-md-end">
+                    <h5 class="section-title">Connect With Me</h5>
+                    <div class="d-flex gap-3 justify-content-md-end">
+                        <a href="https://www.linkedin.com/in/jansonkunz/" target="_blank" class="btn btn-outline-primary" rel="noopener noreferrer">
+                            <i class="bi bi-linkedin me-1"></i> LinkedIn
+                        </a>
+                        <a href="mailto:janson.kunz@byu.edu" class="btn btn-outline-light">
+                            <i class="bi bi-envelope me-1"></i> Email Me
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </div>
+
+    <!-- Print Notice -->
+    <div class="alert alert-info text-center no-print" role="alert" style="margin-top: 2rem;">
+        <i class="bi bi-printer me-2"></i> For best printing results, use the print button in the navigation or press Ctrl+P (Windows) / Cmd+P (Mac)
+    </div>
+
+    <!-- Footer -->
+    <footer class="text-center py-4 mt-5 bg-dark">
+        <div class="container">
+            <p class="mb-0">&copy; 2025 Janson Kunz. All rights reserved.</p>
+            <p class="text-muted small mt-2">Last updated: December 2025</p>
+        </div>
+    </footer>
+
+    <!-- Bootstrap JS and dependencies -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <!-- Bootstrap Icons -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.0/font/bootstrap-icons.css">
+    
+    <!-- Custom JavaScript for Print Functionality -->
+    <script>
+        // Add active class to current nav item
+        document.addEventListener('DOMContentLoaded', function() {
+            // Add active class to current nav item
+            const currentPage = window.location.pathname.split('/').pop() || 'index.html';
+            document.querySelectorAll('.nav-link').forEach(link => {
+                if (link.getAttribute('href') === currentPage) {
+                    link.classList.add('active');
+                    link.setAttribute('aria-current', 'page');
+                } else {
+                    link.classList.remove('active');
+                    link.removeAttribute('aria-current');
+                }
+            });
+            
+            // Smooth scrolling for anchor links
+            document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+                anchor.addEventListener('click', function (e) {
+                    e.preventDefault();
+                    const targetId = this.getAttribute('href');
+                    if (targetId === '#') return;
+                    
+                    const targetElement = document.querySelector(targetId);
+                    if (targetElement) {
+                        window.scrollTo({
+                            top: targetElement.offsetTop - 80,
+                            behavior: 'smooth'
+                        });
+                    }
+                });
+            });
+            
+            // Print functionality
+            const printButton = document.querySelector('.print-button');
+            if (printButton) {
+                printButton.addEventListener('click', function() {
+                    window.print();
+                });
+            }
+        });
+    </script>
+    <script>
+        // Back-to-top visibility
+        document.addEventListener('DOMContentLoaded', function() {
+            const backToTop = document.querySelector('.back-to-top');
+            if (!backToTop) return;
+
+            function updateBackToTop() {
+                if (window.scrollY > 300) {
+                    backToTop.classList.add('visible');
+                } else {
+                    backToTop.classList.remove('visible');
+                }
+            }
+
+            updateBackToTop();
+            window.addEventListener('scroll', updateBackToTop);
+        });
+    </script>
+</body>
+</html>

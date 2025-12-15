@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Janson Kunz - Home</title>
+    <!-- Bootstrap 5 CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Google Fonts - Inter -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <!-- Custom CSS -->
+    <link href="css/main.css" rel="stylesheet">
+    <!-- Favicon would go here if we had one -->
+</head>
+<body id="top">
+    <!-- Navigation -->
+    <nav class="navbar navbar-expand-lg navbar-dark fixed-top">
+        <div class="container">
+            <a class="navbar-brand fw-bold" href="index.html">Janson Kunz</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" 
+                    aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link active" aria-current="page" href="index.html">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="resume.html">Resume</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="scratch.html">Scratch Page</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="app.html">Snake Game</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Back to Top -->
+    <div class="back-to-top" aria-hidden="true">
+        <a href="#top" aria-label="Back to top">↑</a>
+    </div>
+
+    <!-- Hero Section -->
+    <header class="hero-section text-center py-5">
+        <div class="container">
+            <div class="row justify-content-center">
+                <div class="col-lg-8">
+                    <img src="images/resumephoto.jpg" alt="Resume photo" class="rounded-circle mb-4" style="width: 150px; height: 150px; object-fit: cover;">
+                    <h1 class="display-4 fw-bold mb-3">Janson Kunz</h1>
+                    <p class="lead text-muted">Undergraduate Student | Aspiring Professional</p>
+                    <div class="d-flex justify-content-center gap-3 mt-4">
+                        <a href="resume.html" class="btn btn-primary btn-lg px-4">View Resume</a>
+                        <a href="#contact" class="btn btn-outline-light btn-lg px-4">Contact Me</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- About Section -->
+    <section id="about" class="section">
+        <div class="container">
+            <div class="row justify-content-center">
+                <div class="col-lg-8 text-center">
+                    <h2 class="section-title mb-5">About Me</h2>
+                    <p class="lead">
+                            Welcome to my personal website! My name is Janson Kunz. I am  a pre-business major at BYU working to join the accounting program and eventually get my masters in accounting. 
+                            When I'm not studying or working at my sales job, I enjoy leather crafting and spending time in nature. 
+
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Featured Projects section removed as requested -->
+
+    <!-- Contact Section -->
+    <section id="contact" class="section">
+        <div class="container">
+            <div class="row justify-content-center">
+                <div class="col-lg-8 text-center">
+                    <h2 class="mb-4">Get In Touch</h2>
+                    <p class="lead mb-5">Feel free to reach out for collaborations or just a friendly hello!</p>
+                    <div class="d-flex justify-content-center gap-3">
+                        <a href="mailto:jkunz11@byu.edu" class="btn btn-primary">
+                            <i class="bi bi-envelope me-2"></i>Email Me
+                        </a>
+                        <a href="https://www.linkedin.com/in/jansonkunz/" target="_blank" class="btn btn-outline-light">
+                            <i class="bi bi-linkedin me-2"></i>LinkedIn
+                        </a>
+                        <a href="https://github.com/jansonwayne" target="_blank" class="btn btn-outline-light">
+                            <i class="bi bi-github me-2"></i>GitHub
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="text-center py-4">
+        <div class="container">
+            <p class="mb-0">&copy; 2025 Janson Kunz. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <!-- Bootstrap JS and dependencies -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <!-- Bootstrap Icons -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.0/font/bootstrap-icons.css">
+    <script>
+        // Back-to-top visibility and smooth scrolling
+        document.addEventListener('DOMContentLoaded', function() {
+            const backToTop = document.querySelector('.back-to-top');
+
+            function updateBackToTop() {
+                if (window.scrollY > 300) {
+                    backToTop.classList.add('visible');
+                } else {
+                    backToTop.classList.remove('visible');
+                }
+            }
+
+            updateBackToTop();
+            window.addEventListener('scroll', updateBackToTop);
+
+            document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+                anchor.addEventListener('click', function(e) {
+                    const targetId = this.getAttribute('href');
+                    if (!targetId || targetId === '#') return;
+                    e.preventDefault();
+                    const targetElement = document.querySelector(targetId);
+                    const offset = 56; // account for fixed navbar height
+                    if (targetElement) {
+                        window.scrollTo({ top: targetElement.offsetTop - offset, behavior: 'smooth' });
+                    }
+                });
+            });
+        });
+    </script>
+</body>
+</html>
+</html>
